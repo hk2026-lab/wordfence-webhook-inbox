@@ -1,0 +1,64 @@
+{
+  "received_at": "2026-12-29T15:31:06.575Z",
+  "event_type": "created",
+  "vulnerability_id": "00000000-0000-0000-0000-000000000001",
+  "record": {
+    "id": "00000000-0000-0000-0000-000000000001",
+    "title": "Sample new vulnerability",
+    "software": [
+      {
+        "id": "00000000-0000-0000-0000-000000000000",
+        "type": "plugin",
+        "name": "Test Plugin",
+        "slug": "test-plugin",
+        "affected_versions": {
+          "* - 1.0.0": {
+            "from_version": "*",
+            "from_inclusive": true,
+            "to_version": "1.0.",
+            "to_inclusive": true
+          }
+        },
+        "patched": false,
+        "patched_versions": [],
+        "remediation": "No known patch available. Please review the vulnerability's details in depth and employ mitigations based on your organization's risk tolerance. It may be best to uninstall the affected software and find a replacement."
+      }
+    ],
+    "description": "Sample vulnerability description.",
+    "references": [
+      "https://www.wordfence.com/threat-intel/vulnerabilities/id/00000000-0000-0000-0000-000000000000?source=cve"
+    ],
+    "cwe": {
+      "id": 284,
+      "name": "Improper Access Control",
+      "description": null
+    },
+    "cvss": {
+      "vector": "CVSS:3.1\\/AV:N\\/AC:L\\/PR:H\\/UI:N\\/S:C\\/C:L\\/I:L\\/A:N",
+      "score": 5.5,
+      "rating": "Medium"
+    },
+    "cve": "0000-0001",
+    "cve_link": "https://www.cve.org/CVERecord?id=CVE-0000-0001",
+    "researchers": [
+      "wordfence"
+    ],
+    "published": "2023-01-01T00:00:00.000000Z",
+    "updated": "2023-01-01T00:00:00.000000Z",
+    "copyrights": {
+      "message": "This record contains material that is subject to copyright",
+      "copyrights": [
+        {
+          "notice": "Copyright 2012-2026 Defiant Inc.",
+          "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+          "license_url": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+        },
+        {
+          "notice": "Copyright 1999-2026 The MITRE Corporation",
+          "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+          "license_url": "https://www.cve.org/Legal/TermsOfUse"
+        }
+      ]
+    }
+  }
+}
