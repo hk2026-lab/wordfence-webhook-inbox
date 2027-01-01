@@ -1,0 +1,66 @@
+{
+  "received_at": "2027-01-01T07:07:27.606Z",
+  "event_type": "created",
+  "vulnerability_id": "6edbae4c-7940-432a-bb3a-33efda3facec",
+  "record": {
+    "id": "6edbae4c-7940-432a-bb3a-33efda3facec",
+    "title": "Email Log <= 2.64 - Unauthenticated Stored Cross-Site Scripting via Logged Email Content",
+    "software": [
+      {
+        "id": "bdcf8e39-b1e7-4108-a3a2-4b7f2af856cf",
+        "type": "plugin",
+        "name": "Email Log",
+        "slug": "email-log",
+        "affected_versions": {
+          "*-2.64": {
+            "from_version": "*",
+            "from_inclusive": true,
+            "to_version": "2.64",
+            "to_inclusive": true
+          }
+        },
+        "patched": true,
+        "patched_versions": [
+          "2.65"
+        ],
+        "remediation": "Update to version 2.65, or a newer patched version"
+      }
+    ],
+    "description": "The Email Log plugin for WordPress is vulnerable to Stored Cross-Site Scripting via logged email content in all versions up to, and including, 2.64 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is delivered through a public comment whose entity-encoded markup WordPress core decodes into the logged notification email, and it executes when an administrator views that email in the plugin's View Content modal and clicks on the page.",
+    "references": [
+      "https://www.wordfence.com/threat-intel/vulnerabilities/id/6edbae4c-7940-432a-bb3a-33efda3facec"
+    ],
+    "cwe": {
+      "id": 79,
+      "name": "Improper Neutralization of Input During Web Page Generation",
+      "description": "The product does not neutralize or incorrectly neutralizes user-controllable input before it is placed in output that is used as a web page that is served to other users."
+    },
+    "cvss": {
+      "score": 6.4,
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+      "rating": "Medium"
+    },
+    "cve": "CVE-2026-147263",
+    "cve_link": "https://www.cve.org/CVERecord?id=CVE-2026-147263",
+    "researchers": [
+      "daroo"
+    ],
+    "published": "2027-01-01 07:06:04",
+    "updated": "2027-01-01 07:06:04",
+    "copyrights": {
+      "message": "This record contains material that is subject to copyright",
+      "copyrights": [
+        {
+          "notice": "Copyright 2012-2027 Defiant Inc.",
+          "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+          "license_url": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+        },
+        {
+          "notice": "Copyright 1999-2027 The MITRE Corporation",
+          "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+          "license_url": "https://www.cve.org/Legal/TermsOfUse"
+        }
+      ]
+    }
+  }
+}
