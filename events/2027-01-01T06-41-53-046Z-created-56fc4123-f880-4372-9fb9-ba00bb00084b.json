@@ -1,0 +1,66 @@
+{
+  "received_at": "2027-01-01T06:41:53.046Z",
+  "event_type": "created",
+  "vulnerability_id": "56fc4123-f880-4372-9fb9-ba00bb00084b",
+  "record": {
+    "id": "56fc4123-f880-4372-9fb9-ba00bb00084b",
+    "title": "TranslatePress – Translate Multilingual sites with AI Translation <= 3.4.3 - Unauthenticated Account Takeover via Password Reset Link Disclosure",
+    "software": [
+      {
+        "id": "884d97a6-8744-4c54-b83d-837cb3436d40",
+        "type": "plugin",
+        "name": "TranslatePress – Translate Multilingual sites with AI Translation",
+        "slug": "translatepress-multilingual",
+        "affected_versions": {
+          "*-3.4.3": {
+            "from_version": "*",
+            "from_inclusive": true,
+            "to_version": "3.4.3",
+            "to_inclusive": true
+          }
+        },
+        "patched": true,
+        "patched_versions": [
+          "3.4.4"
+        ],
+        "remediation": "Update to version 3.4.4, or a newer patched version"
+      }
+    ],
+    "description": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp-login.php check in the wp_mail_filter function is evaded, and to an SQL comment injection that exposes every dictionary row. This makes it possible for unauthenticated attackers to extract the password reset link of any user, including administrators, with the plaintext reset key and login name, and use it to set a new password and take over the account. This affects sites on Apache servers with the default wp-config.php layout and at least one translation language configured.",
+    "references": [
+      "https://www.wordfence.com/threat-intel/vulnerabilities/id/56fc4123-f880-4372-9fb9-ba00bb00084b"
+    ],
+    "cwe": {
+      "id": 640,
+      "name": "Weak Password Recovery Mechanism for Forgotten Password",
+      "description": "The product contains a mechanism for users to recover or change their passwords without knowing the original password, but the mechanism is weak."
+    },
+    "cvss": {
+      "score": 9.8,
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "rating": "Critical"
+    },
+    "cve": "CVE-2026-156503",
+    "cve_link": "https://www.cve.org/CVERecord?id=CVE-2026-156503",
+    "researchers": [
+      "Emiliano Carrizo (Emitoo)"
+    ],
+    "published": "2027-01-01 06:40:18",
+    "updated": "2027-01-01 06:40:18",
+    "copyrights": {
+      "message": "This record contains material that is subject to copyright",
+      "copyrights": [
+        {
+          "notice": "Copyright 2012-2027 Defiant Inc.",
+          "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+          "license_url": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+        },
+        {
+          "notice": "Copyright 1999-2027 The MITRE Corporation",
+          "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+          "license_url": "https://www.cve.org/Legal/TermsOfUse"
+        }
+      ]
+    }
+  }
+}
